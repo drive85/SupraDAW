@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Supra DAW
+Comment=Record quick demos with drums, loops and a simple mixer
+Exec=sh -c '~/.local/bin/supra-daw'
+Icon=audio-x-generic
+Terminal=false
+Categories=AudioVideo;Audio;Sequencer;
+StartupNotify=true

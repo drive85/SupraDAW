@@ -1,0 +1,16 @@
+# Build output
+supra-daw
+
+# Crash dumps
+core
+core.*
+
+# Local backups and verification screenshots
+.backup/
+.verify/
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
